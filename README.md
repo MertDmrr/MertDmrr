@@ -1,6 +1,6 @@
 <p align="center"><img src="kapak.jpg" alt="Mert Demir, Game Developer, Unity and C#" width="100%"></p>
 
-I am a game developer working mainly with Unity and C#, and a second-year Game Development and Programming student at Istanbul Beykent University. I was president of the university's game development club for three terms.
+I am a game developer working mainly with Unity and C#, and a second-year Game Development and Programming student at Istanbul Beykent University. I was president of the university's game development club for two terms.
 
 ### [mertdmrr.github.io](https://mertdmrr.github.io/?lang=en)
 
