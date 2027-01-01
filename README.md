@@ -2,8 +2,6 @@
 
 I am a game developer working mainly with Unity and C#, and a second-year Game Development and Programming student at Istanbul Beykent University. I was president of the university's game development club for three terms.
 
-**I am looking for an internship from February 2027** (30 working days, insurance covered by the university). My goal is to stay with the same team afterwards.
-
 ## Games
 
 | Game | What it is | What is inside | Links |
